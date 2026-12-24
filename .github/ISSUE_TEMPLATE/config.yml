@@ -1,6 +1,9 @@
 # Blank issues stay enabled: the app's "Review & report…" button and the licence links open pre-filled issues.
 blank_issues_enabled: true
 contact_links:
+  - name: Questions and ideas
+    url: https://github.com/KCArrow/shotrover/discussions
+    about: How do I…, rough ideas, show your setup. Bugs go in an issue here.
   - name: Troubleshooting guide
     url: https://github.com/KCArrow/shotrover/blob/main/docs/TROUBLESHOOTING.md
     about: No video, OpenGL errors, Blender not detected, slow network folders — check here first.

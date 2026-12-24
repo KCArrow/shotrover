@@ -1,0 +1,20 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ask anything about using Shotrover. If something is broken (a crash, a wrong preview, an error),
+        please [open an issue](https://github.com/KCArrow/shotrover/issues/new/choose) instead, or use
+        **Help → Report a problem…** in the app.
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: What are you trying to do?
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Setup
+      description: Distro, desktop, Shotrover version (Help → About). Leave out anything you'd rather not share.
+      placeholder: Rocky 9, GNOME on X11, 1.2.2

@@ -1,0 +1,8 @@
+body:
+  - type: textarea
+    id: show
+    attributes:
+      label: What are you showing?
+      description: A screenshot of your setup, a script that works with Shotrover, how it fits your pipeline.
+    validations:
+      required: true

@@ -1,0 +1,22 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Rough ideas welcome: a format, a preview, a workflow. Ideas that others want and that fit Shotrover
+        become issues on the roadmap.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to be able to do?
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: What do you do today instead?
+      description: Another app, a script, opening the file in the full DCC…
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything that would help
+      description: A sample file or where to find one, a link to a format spec, a screenshot of how another tool does it.

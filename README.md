@@ -216,7 +216,7 @@ Download `shotrover-<version>-portable.zip` from the
 `./make-portable.sh` (output in `dist/`). Unzip anywhere:
 
 ```
-shotrover-1.2.1-portable/
+shotrover-1.2.2-portable/
 ├── shotrover          # launcher: ./shotrover [folder]
 ├── shotrover.py       # the application
 ├── install.sh         # optional: install into ~/.local/bin later
@@ -337,6 +337,8 @@ explained in [docs/TESTING.md](docs/TESTING.md).
 - **Found a bug or have an idea?** Use **Help → Report a problem…** in the app, or
   [open an issue](https://github.com/KCArrow/shotrover/issues/new/choose). Reports from distros
   other than mine are especially welcome.
+- **Question, rough idea, or want to show your setup?** Head to
+  [Discussions](https://github.com/KCArrow/shotrover/discussions).
 - **Want to contribute?** Start with [CONTRIBUTING.md](CONTRIBUTING.md).
 
 More reading: [architecture](docs/ARCHITECTURE.md) · [testing](docs/TESTING.md) ·

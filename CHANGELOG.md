@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.2.2 — 2026-11-26
 
 - "Show in folder" from other applications (browsers, download lists and others) opens Shotrover instead of
   Nautilus, with the file selected. Shotrover answers while it is running; the installed copy also lets the
